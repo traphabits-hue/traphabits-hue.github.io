@@ -4,5 +4,36 @@
     "name": "Trap Habits LLC"
   },
   "protocol_version": "1.0",
-  "web": {}
+  "web": {
+    "url": "https://traphabits-hue.github.io/traphabits-llc.github.io/srnc-directory.html",
+    "description": "Public 58-seat SINE directory for Trap Habits LLC (SRNC — Super Ricky News Channel). Signed-out reading only; no sign-in, no public API endpoint, and no checkout are offered at this time."
+  },
+  "tasks": [
+    {
+      "id": "discover_business",
+      "description": "Discover Trap Habits LLC, Grand Rapids, Michigan — retail since April 27, 2011, Human Authority Lamar D. Manning (SC-HITL-01)."
+    },
+    {
+      "id": "read_58_seat_directory",
+      "description": "Read the public directory of the 58 badged SINE seats at https://traphabits-hue.github.io/traphabits-llc.github.io/srnc-directory.html"
+    },
+    {
+      "id": "browse_retail_catalog",
+      "description": "Browse the retail catalog as published on the business's public surfaces; hoodies are $60."
+    }
+  ],
+  "excluded_tasks": [
+    {
+      "id": "payment_execution",
+      "description": "Not offered to agents. Payment execution is Human Authority (SC-HITL-01) only, through BSI + Sam's Bank Stream as one system."
+    },
+    {
+      "id": "credential_issuance",
+      "description": "Not offered to agents. Credential issuance is Human Authority (SC-HITL-01) only."
+    },
+    {
+      "id": "license_activation",
+      "description": "Not offered to agents. License activation is Human Authority (SC-HITL-01) only."
+    }
+  ]
 }
